@@ -7,7 +7,7 @@ In the past 6 months, RevoBank has faced revenue losses of up to IDR 1B due to f
 ## 📊 Project Overview
 - **Objective:** Identify and implement strategies to increase customer transaction frequency, while achieving a positive business impact of approximately IDR 13.1 billion withina yaer. 
 - **Techniques Used:** Data cleaning, Exploratory Data Analysis, K-Means Clusstering. 
-- **Tools:** Python, SQL, Spreadsheet, Tableau, Power BI
+- **Tools:** Python, SQL, Spreadsheet, Tableau, Canva
 
 ---
 
@@ -34,12 +34,12 @@ In the past 6 months, RevoBank has faced revenue losses of up to IDR 1B due to f
 ---
 
 ## 📈 Results
-![Credit Card Fraud & Customer Behavior Analysis](https://drive.google.com/file/d/1P8a-glO9wmGOmc6Kj8V85UlPEAYGT59b/view?usp=drive_link)
+[Credit Card Fraud & Customer Behavior Analysis](https://drive.google.com/file/d/1P8a-glO9wmGOmc6Kj8V85UlPEAYGT59b/view?usp=drive_link)
 
 ---
 
 ## 🛠️ Tech Stack
-Goole Collab | SSMS 21 | Excel | Tableau | Power BI | Canva
+Goole Collab | SSMS 21 | Excel | Tableau | Canva
 
 ---
 ## 💬 Author
